@@ -1,23 +1,42 @@
-# Hi, I'm Raed Essid 👋
+## Raed Essid
 
-### Automation Developer · DevSecOps Engineer · Infrastructure Engineer
+Automation developer · DevSecOps · Infrastructure
 
-I build reliable automation and the secure infrastructure it runs on: from the code and pipelines, through the security controls, to the platforms they run on.
+I work on the whole path an automation takes: the workflow itself, the pipeline that tests and ships it, and the servers it runs on. I prefer infrastructure that can be torn down and rebuilt from code, secrets that never sit in a repository, and changes that go through review before they reach production.
 
-## 🔧 What I do
+<table>
+<tr>
+<td valign="top" width="33%">
 
-- **Automation development:** end-to-end RPA and workflow automation with UiPath, from design to deployment.
-- **DevSecOps:** CI/CD pipelines, code quality and security scanning, secrets management, and security by default in every stage.
-- **Infrastructure engineering:** Infrastructure as Code, Linux systems, networking and VPNs, container orchestration, and high availability.
+**Automation**
 
-## 🛠️ Tech stack
+UiPath development, from process design to deployment in Orchestrator. Scripting in Python, Bash and PowerShell when a robot is not the right tool.
 
-**Automation:** UiPath · Python · Automation Suite · Orchestrator
+</td>
+<td valign="top" width="33%">
 
-**DevSecOps:** GitLab CI · SonarQube · HashiCorp Vault · Docker · Git
+**DevSecOps**
 
-**Infrastructure:** Terraform · Ansible · Linux (RHEL, Ubuntu) · Kubernetes (RKE2) · WireGuard · Hetzner Cloud · SQL Server (Always On)
+GitLab CI pipelines with code quality and security gates, secrets in HashiCorp Vault, and short-lived credentials for CI jobs.
 
-## 📫 Let's connect
+</td>
+<td valign="top" width="33%">
 
-I'm open to opportunities in automation, DevSecOps and infrastructure engineering.
+**Infrastructure**
+
+Terraform and Ansible on Linux, Kubernetes, VPN access with WireGuard, and highly available databases.
+
+</td>
+</tr>
+</table>
+
+#### Toolbox
+
+<img src="https://skillicons.dev/icons?i=python,bash,powershell,terraform,ansible,linux,redhat,ubuntu,kubernetes,docker,gitlab,git,nginx,grafana,prometheus&perline=15" alt="Tools" />
+
+![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
+![Vault](https://img.shields.io/badge/HashiCorp_Vault-000000?style=flat-square&logo=vault&logoColor=FFEC6E)
+![SonarQube](https://img.shields.io/badge/SonarQube-126ED3?style=flat-square&logo=sonarqubeserver&logoColor=white)
+![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
+![Hetzner](https://img.shields.io/badge/Hetzner_Cloud-D50C2D?style=flat-square&logo=hetzner&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logoColor=white)
